@@ -46,7 +46,3 @@ This project provides a practical SOHO (small office/home office) network design
 - OSPF Area 0 is used for the router-to-router route exchange
 - The edge router advertises the default route toward the NAT cloud
 - The core router receives and propagates the routed LAN subnets
-
-## Notes
-
-Replace the node images and interfaces with whichever GNS3 appliance images are available in your lab. The example configs are intentionally simple and meant to be a good starting point for a polished GitHub-ready lab later.
