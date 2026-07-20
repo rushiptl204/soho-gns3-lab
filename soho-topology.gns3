@@ -1,0 +1,66 @@
+{
+  "version": "3.0",
+  "project_id": "soho-gns3-template",
+  "topology": {
+    "nodes": [
+      {
+        "id": "cloud1",
+        "name": "Internet/NAT",
+        "node_type": "cloud",
+        "label": "Internet/NAT"
+      },
+      {
+        "id": "router1",
+        "name": "SOHO Router",
+        "node_type": "dynamips",
+        "label": "SOHO Router"
+      },
+      {
+        "id": "switch1",
+        "name": "LAN Switch",
+        "node_type": "iol",
+        "label": "LAN Switch"
+      },
+      {
+        "id": "pc1",
+        "name": "Office PC",
+        "node_type": "vpcs",
+        "label": "Office PC"
+      },
+      {
+        "id": "pc2",
+        "name": "Guest PC",
+        "node_type": "vpcs",
+        "label": "Guest PC"
+      },
+      {
+        "id": "printer1",
+        "name": "Printer/Server",
+        "node_type": "vpcs",
+        "label": "Printer"
+      }
+    ],
+    "links": [
+      {
+        "source": "cloud1",
+        "target": "router1"
+      },
+      {
+        "source": "router1",
+        "target": "switch1"
+      },
+      {
+        "source": "switch1",
+        "target": "pc1"
+      },
+      {
+        "source": "switch1",
+        "target": "pc2"
+      },
+      {
+        "source": "switch1",
+        "target": "printer1"
+      }
+    ]
+  }
+}
